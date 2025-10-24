@@ -1,0 +1,402 @@
+/* Estilos generales */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+a {
+  text-decoration: none;
+  color: #2a9d8f;
+}
+
+ul, ol {
+  list-style-position: inside;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin-bottom: 1rem;
+  color: #264653;
+}
+
+/* Header y navegación */
+header {
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 150px;
+  margin-right: 10px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu li {
+  margin: 0 10px;
+}
+
+.menu a {
+  color: #264653;
+  font-weight: bold;
+  padding: 5px 10px;
+  transition: color 0.3s;
+}
+
+.menu a:hover, .menu a.active {
+  color: #2a9d8f;
+  border-bottom: 2px solid #2a9d8f;
+}
+
+.search-bar input {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+/* Sección Hero */
+.hero {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.hero-text {
+  padding: 2rem;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 5px;
+  max-width: 800px;
+  margin: 0 auto;
+  margin-top: -50px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Secciones generales */
+section {
+  padding: 2rem;
+  margin-bottom: 2rem;
+  background-color: #fff;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #264653;
+  border-bottom: 2px solid #2a9d8f;
+  padding-bottom: 0.5rem;
+}
+
+/* Recetas destacadas */
+.recipe-container, .recipe-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.recipe-card {
+  flex: 0 1 calc(33.333% - 20px);
+  min-width: 250px;
+  background: #fff;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.recipe-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.recipe-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.recipe-card h3 {
+  padding: 10px;
+  font-size: 1.2rem;
+}
+
+.recipe-card p {
+  padding: 0 10px 10px;
+  color: #555;
+}
+
+.btn {
+  display: block;
+  margin: 10px;
+  padding: 8px 16px;
+  background-color: #2a9d8f;
+  color: white;
+  text-align: center;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #264653;
+}
+
+/* Últimas noticias */
+.news-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.news-item {
+  flex: 1 1 300px;
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 10px;
+  color: #2a9d8f;
+  font-weight: bold;
+}
+
+.read-more:hover {
+  text-decoration: underline;
+}
+
+/* Página de recetas */
+.recipe-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Página de receta detallada */
+.recipe-header {
+  margin-bottom: 1.5rem;
+}
+
+.breadcrumbs {
+  color: #777;
+  margin-bottom: 1rem;
+}
+
+.recipe-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.recipe-image {
+  flex: 1 1 200px;
+}
+
+.recipe-info {
+  flex: 1 1 500px;
+}
+
+.recipe-metadata {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+.recipe-description, .recipe-ingredients, .recipe-steps, .recipe-video, .recipe-nutrition {
+  margin-bottom: 20px;
+}
+
+.recipe-video video {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+/* Página de noticias */
+.featured-article {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+  background: #f9f9f9;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.featured-article .article-image {
+  flex: 1 1 350px;
+  height: 350px;
+}
+
+.featured-article .article-content {
+  flex: 1 1 400px;
+  padding: 20px;
+}
+
+.articles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.article-card {
+  background: #f9f9f9;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.article-card .article-image img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.article-card .article-content {
+  padding: 15px;
+}
+
+/* Página de contacto */
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.contact-info, .contact-form {
+  flex: 1 1 400px;
+}
+
+.contact-details {
+  margin-top: 20px;
+}
+
+.contact-item {
+  margin-bottom: 15px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-group input, .form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.form-group.checkbox {
+  display: flex;
+  align-items: center;
+}
+
+.form-group.checkbox input {
+  width: auto;
+  margin-right: 10px;
+}
+
+/* Footer */
+footer {
+  background-color: #264653;
+  color: #fff;
+  padding: 2rem;
+  text-align: center;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.social-links {
+  margin-top: 1rem;
+}
+
+.social-links a {
+  margin: 0 10px;
+  color: #f4a261;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+  }
+    
+  .menu {
+    margin: 15px 0;
+    }
+    
+    .recipe-content {
+    flex-direction: column;
+    }
+    
+    .featured-article {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .menu {
+    flex-direction: column;
+    align-items: center;
+  }
+    
+  .menu li {
+    margin: 5px 0;
+  }
+  
+  .recipe-card {
+    min-width: 100%;
+  }
+}
